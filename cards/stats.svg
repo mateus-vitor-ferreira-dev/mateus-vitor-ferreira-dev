@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">mateus-ferreira-profissional-dev&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 35, Total Commits  (last year) : 6613, Total PRs: 3294, Total Issues: 1658, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 35, Total Commits  (last year) : 6616, Total PRs: 3305, Total Issues: 1663, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 62.38008114702854;
+        stroke-dashoffset: 62.38008114324895;
       }
     }
   
